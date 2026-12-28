@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs><linearGradient id="bubble" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#7059FC"/><stop offset="1" stop-color="#4333D0"/></linearGradient></defs>
+  <path fill="url(#bubble)" d="M 288,66 H 736 C 873,66 956,159 956,292 V 550 C 956,687 872,778 736,778 H 505 L 269,965 V 771 C 142,749 68,663 68,535 V 292 C 68,159 150,66 288,66 Z"/>
+  <path d="M 363,287 L 227,420 L 363,553 M 662,287 L 796,420 L 662,553" fill="none" stroke="#FFFFFF" stroke-width="78" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 583,253 L 449,586" fill="none" stroke="#63E5CB" stroke-width="76" stroke-linecap="round"/>
+</svg>
